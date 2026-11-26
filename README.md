@@ -1,0 +1,1 @@
+# LasPinas_ICT10R_Q2Seatwork1_Combong_Lance
